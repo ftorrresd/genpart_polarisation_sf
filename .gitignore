@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+genpart_polarisation_sf/lib/*.so
